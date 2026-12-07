@@ -32,3 +32,7 @@ DOMAIN,tools.duohao.xyz
 DOMAIN,achive.duohao.xyz
 DOMAIN,lwnlh.com
 DOMAIN,www.lwnlh.com
+
+# Tailscale 登录页与安装包（走代理防国内访问受限）
+DOMAIN,login.tailscale.com
+DOMAIN,pkgs.tailscale.com

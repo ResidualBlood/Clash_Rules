@@ -39,3 +39,9 @@ DOMAIN-SUFFIX,trndxf.xin
 DOMAIN-SUFFIX,liangxin1.xyz
 DOMAIN-SUFFIX,sykj.biz
 
+# Tailscale 控制面、DERP 与内网段（默认直连，排在 Global.list 之前）
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
