@@ -1,0 +1,40 @@
+#---------------------------------------------------#
+# 海外服务器专用 Clash Meta (Mihomo) 通用配置模板
+# 特点：全海外纯 DNS、redir-host（无 Fake-IP）、禁 IPv6、强嗅探
+#---------------------------------------------------#
+mixed-port: 7890
+redir-port: 7892
+allow-lan: true
+bind-address: "*"
+ipv6: false
+mode: rule
+log-level: info
+external-controller: '0.0.0.0:9090'
+
+# 全局流量嗅探，确保透明代理按 IP 连接时也能还原域名命中规则
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  override-destination: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+
+# 海外纯净 DNS（无国内 DNS、无 geosite:cn、无 fake-ip 198.18.0.0/16 指纹）
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  enhanced-mode: redir-host
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://dns.google/dns-query
