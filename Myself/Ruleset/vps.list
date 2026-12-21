@@ -17,6 +17,9 @@ IP-CIDR,151.145.67.0/24,no-resolve
 IP-CIDR,47.243.8.0/24,no-resolve
 
 
+# 只走 Tailscale 的 h1 内网面板（A 记录指向 100.x，公网 403，必须直连）；mail 同类
+DOMAIN,hub115.duohao.xyz
+DOMAIN,mail.duohao.xyz
 DOMAIN-SUFFIX,duohao.xyz
 DOMAIN-SUFFIX,lwnlh.com
 DOMAIN-SUFFIX,252122.xyz
