@@ -3,7 +3,7 @@ DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,gateway.push.apple.com
 DOMAIN-SUFFIX,api.push.apple.com
 DOMAIN-SUFFIX,sandbox.push.apple.com
-DOMAIN-KEYWORD,apple.com.edgekey.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 
 # 关键负载均衡入口（很多用户反馈必须加这些）
 DOMAIN-KEYWORD,init-p01st.push.apple.com

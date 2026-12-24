@@ -25,13 +25,16 @@ DOMAIN,h1npm.duohao.xyz
 DOMAIN,npmjp.252122.xyz
 DOMAIN,npmjpv6.252122.xyz
 
-# Cloudflare Pages / 前端静态站
+# Cloudflare Pages / Proxied / Vercel 站点
 DOMAIN,mv.duohao.xyz
 DOMAIN,zy.duohao.xyz
 DOMAIN,tools.duohao.xyz
 DOMAIN,achive.duohao.xyz
-DOMAIN,lwnlh.com
-DOMAIN,www.lwnlh.com
+DOMAIN,www.duohao.xyz
+DOMAIN,test.duohao.xyz
+DOMAIN,linkbd.duohao.xyz
+DOMAIN,bookworm.252122.xyz
+DOMAIN-SUFFIX,lwnlh.com
 
 # Tailscale 登录页与安装包（走代理防国内访问受限）
 DOMAIN,login.tailscale.com
