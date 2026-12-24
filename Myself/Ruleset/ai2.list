@@ -42,6 +42,13 @@ DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,vertexaisearch.cloud.google.com
+DOMAIN,stitch.googleapis.com
+DOMAIN,stitch.withgoogle.com
+DOMAIN,stitch.google.com
