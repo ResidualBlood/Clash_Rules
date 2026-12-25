@@ -44,6 +44,7 @@ DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,aicode.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
