@@ -1,0 +1,17 @@
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,braintreegateway.com
+DOMAIN,payments.braintree-api.com
+DOMAIN-SUFFIX,paddle.com
+DOMAIN-SUFFIX,adyen.com
+DOMAIN-SUFFIX,checkout.com
+DOMAIN-SUFFIX,lemonsqueezy.com
+DOMAIN-SUFFIX,gumroad.com
+DOMAIN,device.maxmind.com
+DOMAIN,d-ipv4.mmapiws.com
+DOMAIN,d-ipv6.mmapiws.com
