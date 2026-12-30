@@ -2,7 +2,15 @@ DOMAIN-SUFFIX,st.com
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,digi.com
-DOMAIN-SUFFIX,pypi.org
-DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,netlify.com
+DOMAIN-SUFFIX,supabase.com
+DOMAIN-SUFFIX,kaggle.com
+DOMAIN-SUFFIX,ti.com
+DOMAIN-SUFFIX,analog.com
+DOMAIN-SUFFIX,nxp.com
+DOMAIN-SUFFIX,infineon.com
+DOMAIN-SUFFIX,microchip.com
+DOMAIN-SUFFIX,digikey.com
+DOMAIN-SUFFIX,mouser.com
