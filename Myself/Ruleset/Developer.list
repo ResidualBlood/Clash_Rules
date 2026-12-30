@@ -2,3 +2,7 @@ DOMAIN-SUFFIX,st.com
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,digi.com
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
