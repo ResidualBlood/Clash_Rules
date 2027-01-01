@@ -1,11 +1,3 @@
 DOMAIN-SUFFIX,misskey.io
 DOMAIN-SUFFIX,misskeyusercontent.jp
 DOMAIN-KEYWORD,misskey
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-DOMAIN,guzzoni.apple.com
-DOMAIN,smoot.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,gs-loc.apple.com
